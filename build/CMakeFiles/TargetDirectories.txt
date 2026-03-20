@@ -1,0 +1,3 @@
+/home/blixture/coding/cracked/aethervane/build/CMakeFiles/aether_vane.dir
+/home/blixture/coding/cracked/aethervane/build/CMakeFiles/edit_cache.dir
+/home/blixture/coding/cracked/aethervane/build/CMakeFiles/rebuild_cache.dir
